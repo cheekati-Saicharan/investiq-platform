@@ -1,0 +1,170 @@
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+}
+
+.section {
+  margin-top: 24px;
+  padding: 20px 0;
+  border-top: 1px solid #d9dee8;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.input {
+  min-width: 180px;
+  padding: 10px 12px;
+  border: 1px solid #c8d0dc;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.primaryButton {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #1f6feb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primaryButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.buyButton {
+  background: #15803d;
+}
+
+.sellButton {
+  background: #b91c1c;
+}
+
+.portfolioList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.portfolioCard {
+  padding: 16px;
+  border: 1px solid #d9dee8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.selected {
+  border-color: #1f6feb;
+  box-shadow: 0 0 0 2px rgba(31, 111, 235, 0.12);
+}
+
+.portfolioName {
+  font-weight: 700;
+}
+
+.portfolioValue {
+  margin-top: 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.portfolioGain {
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.statBox {
+  padding: 14px;
+  border: 1px solid #d9dee8;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.statValue {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.holdingsTable {
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+.holdingsTable table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.holdingsTable th,
+.holdingsTable td {
+  padding: 10px;
+  border: 1px solid #d9dee8;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.holdingsTable th:first-child,
+.holdingsTable td:first-child {
+  text-align: left;
+}
+
+.symbol {
+  font-weight: 700;
+}
+
+.positive {
+  color: #15803d;
+}
+
+.negative {
+  color: #b91c1c;
+}
+
+.error {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.loading,
+.empty {
+  margin-top: 16px;
+  color: #64748b;
+}

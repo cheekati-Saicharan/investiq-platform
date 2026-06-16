@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: scoring-engine-service
+  
+  datasource:
+    url: jdbc:postgresql://postgres:5432/investiq
+    username: investiq_user
+    password: investiq_pass
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: false
+  
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8002
+  servlet:
+    context-path: /api
+
+market-data:
+  base-url: ${MARKET_DATA_BASE_URL:http://localhost:8001/api/market-data}
+
+logging:
+  level:
+    root: INFO
+    com.investiq: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
